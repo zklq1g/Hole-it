@@ -1,0 +1,6 @@
+*.apk
+_apk_extract
+extracted_preview
+tools
+node_modules
+dist

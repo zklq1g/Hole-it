@@ -1,0 +1,9 @@
+_apk_extract/
+tools/.venv/
+extracted_preview/
+node_modules/
+dist/
+
+*.apk
+tools/export_log.txt
+tools/asset_report.txt
